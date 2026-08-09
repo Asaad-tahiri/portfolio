@@ -1,0 +1,10 @@
+allowBuilds:
+  '@tsparticles/engine': false
+  core-js: false
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+ignoredBuiltDependencies:
+  - core-js
+  - sharp
+  - unrs-resolver

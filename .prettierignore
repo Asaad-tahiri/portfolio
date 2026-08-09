@@ -1,0 +1,7 @@
+node_modules
+.next
+build
+out
+dist
+coverage
+pnpm-lock.yaml
