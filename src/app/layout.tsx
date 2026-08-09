@@ -21,6 +21,11 @@ export const metadata: Metadata = {
   },
   description:
     "Élève ingénieur en Systèmes d'Information & Production — ENSMR. Portfolio professionnel.",
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({
