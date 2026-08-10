@@ -1,26 +1,7 @@
-# Portfolio dynamique — budget 0 €
+# Portfolio dynamique 
  
 Portfolio personnel dynamique permettant de présenter un profil professionnel, des compétences, des expériences, des formations et des projets. Les contenus sont administrés depuis une interface protégée et alimentent le site public, le CV et, dans une phase ultérieure, un assistant RAG.
  
-> **État :** conception validée, scaffold à créer. Le développement sera réalisé en ligne de commande depuis Visual Studio Code.
- 
-## Contrainte non négociable : 0 €
- 
-Le projet ne doit générer **aucune dépense obligatoire**, pendant le développement comme en production.
- 
-Cela signifie :
- 
-- aucun abonnement payant ;
-- aucune API facturée à l’usage ;
-- aucune carte bancaire requise pour faire fonctionner le projet ;
-- aucune mise à niveau automatique vers une offre payante ;
-- aucun nom de domaine acheté : utilisation d’un sous-domaine gratuit ;
-- arrêt, limitation ou dégradation contrôlée d’une fonctionnalité lorsqu’un quota gratuit est atteint ;
-- possibilité de remplacer un fournisseur qui supprime son offre gratuite.
- 
-Le budget de 0 € concerne les frais directement facturés par le projet. L’ordinateur, la connexion Internet et l’électricité déjà disponibles pour le développement ne sont pas comptabilisés comme des services du projet.
- 
-Les offres gratuites et leurs conditions peuvent évoluer. Elles seront vérifiées avant chaque déploiement. Le projet ne doit jamais dépendre d’un quota gratuit sans disposer d’un mode dégradé.
  
 ## Objectifs
  
@@ -76,7 +57,6 @@ Le projet sera livré par incréments afin d’éviter que l’administration av
 | Langue initiale | Français | L’anglais ne bloque pas le MVP |
 | Thème | Clair en priorité | Design professionnel demandé ; sombre reporté |
  
-Les fournisseurs seront isolés derrière des adaptateurs. Leur choix final sera validé au moment du déploiement après vérification de leurs conditions gratuites.
  
 ## Ce qui est volontairement absent du MVP
  
@@ -91,7 +71,6 @@ Les fournisseurs seront isolés derrière des adaptateurs. Leur choix final sera
 - notification e-mail indispensable ;
 - domaine personnalisé payant.
  
-Ces composants ne pourront être ajoutés que s’ils restent gratuits et répondent à un besoin mesuré.
  
 ## Architecture MVP
  
